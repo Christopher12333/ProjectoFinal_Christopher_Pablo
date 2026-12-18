@@ -12,9 +12,10 @@
 # How to play
 
 Controles:
-  WASD: Movimiento
-  Space bar: Brinco
-  Mouse: Mover Camara
+
+WASD: Movimiento
+Space bar: Brinco
+Mouse: Mover Camara
 
 # Juego de Captura de Objetos
 
