@@ -53,6 +53,7 @@
 ## 2. Assets adquiridos
 
 **Casas:** Se adquirieron assets de casas para representar viviendas dentro del mapa y evitar que hubiera demasiado espacio vacío.
+Referencia: https://assetstore.unity.com/packages/3d/environments/wooden-house-free-low-poly-270889
 
 **Casas**
 
@@ -74,11 +75,11 @@ El recorrido por el que se desplaza el jugador tiene una estructura cíclica, de
 
 **Codigo del Jugador**
 
-para el jugador el codigo de movimento horizontal de la camara y el movimeinto del jugador fueron similares a lo visto en clase. en cuanto al movimiento vertical de la camara se decidio que la camara misma rotaria verticalmente mientras que el modelo del jugador se encarga de la rotacion horizontal. El codigo de brinco es similar a el challenge 3 excepto por el cooldown que se le dio al brinco para evitar ciertas cosas en el mapa. 
+Para el jugador el codigo de movimento horizontal de la camara y el movimeinto del jugador fueron similares a lo visto en clase. en cuanto al movimiento vertical de la camara se decidio que la camara misma rotaria verticalmente mientras que el modelo del jugador se encarga de la rotacion horizontal. El codigo de brinco es similar a el challenge 3 excepto por el cooldown que se le dio al brinco para evitar ciertas cosas en el mapa. 
 
 **Posiciones de items**
 
-para las posiciones de los items  que se recolectan se creo un ItemPlacer y las posiciones posibles se le asignaron como children. Luego se añadieron a una lista y se escogieron al azar de esa lista posiciones y se colocó un preset del item  en esa posicion.
+Para las posiciones de los items  que se recolectan se creo un ItemPlacer y las posiciones posibles se le asignaron como children. Luego se añadieron a una lista y se escogieron al azar de esa lista posiciones y se colocó un preset del item  en esa posicion.
 
 **codigo de los items**
 
