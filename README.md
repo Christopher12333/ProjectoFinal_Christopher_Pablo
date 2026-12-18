@@ -72,8 +72,28 @@ El recorrido por el que se desplaza el jugador tiene una estructura cíclica, de
 
 ## 4. Código
 
+**Codigo del Jugador**
+
+para el jugador el codigo de movimento horizontal de la camara y el movimeinto del jugador fueron similares a lo visto en clase. en cuanto al movimiento vertical de la camara se decidio que la camara misma rotaria verticalmente mientras que el modelo del jugador se encarga de la rotacion horizontal. El codigo de brinco es similar a el challenge 3 excepto por el cooldown que se le dio al brinco para evitar ciertas cosas en el mapa. 
+
+**Posiciones de items**
+
+para las posiciones de los items  que se recolectan se creo un ItemPlacer y las posiciones posibles se le asignaron como children. Luego se añadieron a una lista y se escogieron al azar de esa lista posiciones y se colocó un preset del item  en esa posicion.
+
+**codigo de los items**
+
+Para los items simplemente se hizo codigo para enviarle el puntaje asignado a los items y eliminar el item recolectado cuando el jugador le pasa por encima.
+
+**codigo para game manager**
+
+El codigo del game manager se encarga de decidir si el jugador gana o pierde. si consigues todos los objetos posibles ganas. si se acaba el tiempo pierdes. El game manager tambien se encarga de calcular el puntaje total y el tiempo. 
+
+**codigo para el canvas**
+
+el texto de tiempo y score tiene un codigo simple que agarra los valores de los otros scripts para enseñarselos al jugador.
+
 ## 5. Experiencia obtenida
 
 **Christopher Rodríguez Hernández:** Esta fue mi primera experiencia asumiendo el rol de diseñador de niveles, por lo que fue un proceso novedoso y una experiencia que disfruté. Me gustó tener la oportunidad de pensar en cómo construir el mapa y diseñarlo tomando en cuenta la experiencia de un posible jugador. Además, encontré un reto particular al considerar las alturas y las distancias entre las plataformas, ya que era importante crear un nivel que fuera desafiante, pero que también resultara manejable para otros jugadores. En general, fue una experiencia interesante que me permitió apreciar mejor el proceso de diseño de videojuegos y la planificación que requiere.
 
-**Pablo Alexander Muñoz López:**
+**Pablo Alexander Muñoz López:** Diseñar las mecanicas del jugador teniendo en cuenta que debe se ser capaz de completar todos  los brincos sin que pase por areas que no deberia fue interesante. Lo mas complicado fue jugar on los valores de las variables hasta que  llegaran a un punto satisfactorio. Fue divertido averiguar una forma de colocar objetos al azar a travez del mapa aprobechando el diseño del mapa.
