@@ -13,8 +13,10 @@
 
 Controles:
 
-WASD: Movimiento
-Space bar: Brinco
+WASD: Movimiento  
+
+Space bar: Brinco  
+
 Mouse: Mover Camara
 
 # Juego de Captura de Objetos
