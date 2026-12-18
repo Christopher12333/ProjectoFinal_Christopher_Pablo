@@ -9,6 +9,13 @@
 
 <img width="239" height="178" alt="image" src="https://github.com/user-attachments/assets/2ef25096-9cd9-47ba-94f0-da82b929876d" />
 
+# How to play
+
+Controles:
+  WASD: Movimiento
+  Space bar: Brinco
+  Mouse: Mover Camara
+
 # Juego de Captura de Objetos
 
 ## 1. Creación de Assets
@@ -87,11 +94,11 @@ Para los items simplemente se hizo codigo para enviarle el puntaje asignado a lo
 
 **codigo para game manager**
 
-El codigo del game manager se encarga de decidir si el jugador gana o pierde. si consigues todos los objetos posibles ganas. si se acaba el tiempo pierdes. El game manager tambien se encarga de calcular el puntaje total y el tiempo. 
+El codigo del game manager se encarga de decidir si el jugador gana o pierde. si consigues todos los objetos posibles ganas. Si se acaba el tiempo pierdes. El game manager tambien se encarga de calcular el puntaje total y el tiempo. 
 
 **codigo para el canvas**
 
-el texto de tiempo y score tiene un codigo simple que agarra los valores de los otros scripts para enseñarselos al jugador.
+El texto de tiempo y score tiene un codigo simple que agarra los valores de los otros scripts para enseñarselos al jugador.
 
 ## 5. Experiencia obtenida
 
