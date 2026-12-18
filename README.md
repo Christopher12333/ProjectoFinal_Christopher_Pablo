@@ -45,6 +45,14 @@ Escena de Perdida: La condicion de fallar es si se pasan 5 minutos sin colleccio
 
 **Escena de Perdida**
 
+<img width="811" height="345" alt="Screenshot 2026-12-17 224352" src="https://github.com/user-attachments/assets/14e15522-7ca8-4290-8d5d-e27ce49f98eb" />
+
+Escena de Victoria: Si se consigue adquirir los cuatro objetivos colocados aleatoreamente, se presenta una
+escena de victoria.
+
+**Escena de Victoria**
+
+<img width="844" height="290" alt="image" src="https://github.com/user-attachments/assets/361b4313-9c85-4e6b-8cba-b5d7129fb039" />
 
 
 
